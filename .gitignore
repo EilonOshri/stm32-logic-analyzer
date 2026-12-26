@@ -1,55 +1,35 @@
-# Prerequisites
-*.d
-
-# Object files
+# --- STM32CubeIDE / Embedded (Firmware/) ---
+Debug/
+Release/
 *.o
-*.ko
-*.obj
+*.d
 *.elf
-
-# Linker output
-*.ilk
 *.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
+*.list
+*.bin
 *.hex
+.settings/
+.metadata/
 
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
+# --- Python (host-gui/) ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# --- KiCad (Hardware/) ---
+*-backups/
+*.kicad_prl
+*.bak
+*.bck
+*.lck
+fp-info-cache
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-rescue.*
 
-# debug information files
-*.dwo
+# --- OS & General ---
+.DS_Store
+Thumbs.db
